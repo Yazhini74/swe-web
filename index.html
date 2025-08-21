@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SWE Sathyabama Student Chapter - Empowering Women Engineers</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%); }
+    .glass-effect { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); }
+    .hover-lift { transition: all 0.3s ease; }
+    .hover-lift:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1); }
+    .text-gradient { background: linear-gradient(45deg, #f093fb, #f5576c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    
+    /* Animated Stars Background */
+    .stars {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+    
+    .star {
+      position: absolute;
+      background: white;
+      border-radius: 50%;
+      animation: twinkle 3s infinite;
+    }
+    
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.3; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.2); }
+    }
+    
+    /* Content overlay */
+    .content-overlay {
+      position: relative;
+      z-index: 1;
+    }
+    
+    /* Image hover effects */
+    .image-hover {
+      transition: all 0.3s ease;
+    }
+    
+    .image-hover:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 30px rgba(240, 147, 251, 0.3);
+    }
+    
+    /* Floating animation */
+    .float {
+      animation: float 6s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-purple-900 via-purple-800 to-pink-600 text-white min-h-screen">
+
+  <!-- Animated Stars Background -->
+  <div class="stars" id="stars"></div>
+
+  <!-- Main Content -->
+  <div class="content-overlay">
+
+  <!-- Header -->
+  <header class="glass-effect sticky top-0 z-50">
+    <div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+             <div class="flex items-center space-x-3">
+         <img src="logoo.jpg" alt="SWE Logo" class="h-12 w-12 rounded-full">
+         <div>
+           <h1 class="text-2xl font-bold">SWE Sathyabama</h1>
+           <p class="text-xs text-purple-200">Student Chapter</p>
+         </div>
+       </div>
+      <nav class="hidden md:flex space-x-8">
+        <a href="#about" class="hover:text-pink-200 transition-colors">About</a>
+        <a href="#vision" class="hover:text-pink-200 transition-colors">Vision</a>
+        <a href="#contributions" class="hover:text-pink-200 transition-colors">Contributions</a>
+        <a href="#research" class="hover:text-pink-200 transition-colors">Research</a>
+        <a href="#programs" class="hover:text-pink-200 transition-colors">Programs</a>
+        <a href="#events" class="hover:text-pink-200 transition-colors">Events</a>
+        <a href="#join" class="hover:text-pink-200 transition-colors">Join Us</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden text-white text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden glass-effect text-center py-4 space-y-4">
+    <a href="#about" class="block hover:text-pink-200 transition-colors">About</a>
+    <a href="#vision" class="block hover:text-pink-200 transition-colors">Vision</a>
+    <a href="#contributions" class="block hover:text-pink-200 transition-colors">Contributions</a>
+    <a href="#research" class="block hover:text-pink-200 transition-colors">Research</a>
+    <a href="#programs" class="block hover:text-pink-200 transition-colors">Programs</a>
+    <a href="#events" class="block hover:text-pink-200 transition-colors">Events</a>
+    <a href="#join" class="block hover:text-pink-200 transition-colors">Join Us</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="flex flex-col items-center text-center px-6 py-20 min-h-screen justify-center">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="text-left">
+          <h2 class="text-5xl md:text-6xl font-extrabold leading-tight mb-6">
+            Empowering Women <span class="text-gradient">Engineers</span> 
+            <br>at Sathyabama
+          </h2>
+          <p class="text-xl text-purple-100 mb-8 leading-relaxed">
+            A dynamic platform dedicated to advancing women in engineering and technology. 
+            Rooted in the values of women empowerment, we provide a supportive community 
+            where students can cultivate leadership, innovation, and technical excellence.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#join" class="bg-gradient-to-r from-pink-400 to-purple-400 hover:from-pink-300 hover:to-purple-300 text-black font-semibold rounded-full px-8 py-4 text-lg shadow-lg transition-all hover-lift">
+              <i class="fas fa-rocket mr-2"></i>Join Our Chapter
+            </a>
+            <a href="#about" class="glass-effect hover:bg-white/20 text-white font-semibold rounded-full px-8 py-4 text-lg transition-all hover-lift">
+              <i class="fas fa-info-circle mr-2"></i>Learn More
+            </a>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="grid grid-cols-2 gap-4">
+                         <div class="space-y-4">
+               <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=300&fit=crop&crop=face" 
+                    alt="Indian Women in Engineering" 
+                    class="w-full h-48 object-cover rounded-2xl image-hover float">
+               <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=400&h=300&fit=crop" 
+                    alt="Indian Women Engineers Working" 
+                    class="w-full h-48 object-cover rounded-2xl image-hover">
+             </div>
+             <div class="space-y-4 pt-8">
+               <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400&h=300&fit=crop" 
+                    alt="Indian Women in Technology" 
+                    class="w-full h-48 object-cover rounded-2xl image-hover">
+               <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=300&fit=crop" 
+                    alt="Indian Women Engineers Collaborating" 
+                    
+                    class="w-full h-48 object-cover rounded-2xl image-hover float">
+             </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Campus Events Section -->
+  <section id="events" class="py-20 px-6 bg-purple-900/50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-5xl font-bold mb-6">Campus Events</h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto"></div>
+        <p class="text-purple-200 mt-4 max-w-3xl mx-auto">Here are sample upcoming events inspired by SWE programming. Replace or expand with your real campus schedule anytime.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Event 1 -->
+        <div class="glass-effect rounded-2xl overflow-hidden hover-lift">
+          <div class="p-6">
+            <div class="flex items-center text-sm text-pink-300 mb-2"><i class="fas fa-calendar-alt mr-2"></i>Aug 28, 2025 • 4:00 – 6:00 PM</div>
+            <h3 class="text-xl font-bold mb-2">Kickoff & Info Session</h3>
+            <p class="text-purple-200 text-sm mb-4">Meet the board, discover programs, and learn how to get involved this semester.</p>
+            <div class="flex items-center justify-between">
+              <span class="text-sm text-purple-300"><i class="fas fa-map-marker-alt mr-2"></i>Auditorium A</span>
+              <a href="#" class="text-pink-300 hover:text-pink-200 text-sm">Details <i class="fas fa-arrow-right ml-1"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="glass-effect rounded-2xl overflow-hidden hover-lift">
+          <div class="p-6">
+            <div class="flex items-center text-sm text-pink-300 mb-2"><i class="fas fa-calendar-alt mr-2"></i>Sep 12, 2025 • 5:00 – 7:00 PM</div>
+            <h3 class="text-xl font-bold mb-2">Resume & Career Fair Prep</h3>
+            <p class="text-purple-200 text-sm mb-4">Hands-on session to polish your resume, elevator pitch, and LinkedIn before hiring season.</p>
+            <div class="flex items-center justify-between">
+              <span class="text-sm text-purple-300"><i class="fas fa-map-marker-alt mr-2"></i>Lab Block 2 • Room 204</span>
+              <a href="#" class="text-pink-300 hover:text-pink-200 text-sm">Register <i class="fas fa-arrow-right ml-1"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="glass-effect rounded-2xl overflow-hidden hover-lift">
+          <div class="p-6">
+            <div class="flex items-center text-sm text-pink-300 mb-2"><i class="fas fa-calendar-alt mr-2"></i>Sep 26, 2025 • 6:00 – 8:00 PM</div>
+            <h3 class="text-xl font-bold mb-2">Mentor Night: Women in Tech</h3>
+            <p class="text-purple-200 text-sm mb-4">Network with alumni and industry mentors across software, hardware, and research roles.</p>
+            <div class="flex items-center justify-between">
+              <span class="text-sm text-purple-300"><i class="fas fa-map-marker-alt mr-2"></i>Innovation Hub</span>
+              <a href="#" class="text-pink-300 hover:text-pink-200 text-sm">RSVP <i class="fas fa-arrow-right ml-1"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 4 -->
+        <div class="glass-effect rounded-2xl overflow-hidden hover-lift">
+          <div class="p-6">
+            <div class="flex items-center text-sm text-pink-300 mb-2"><i class="fas fa-calendar-alt mr-2"></i>Oct 10, 2025 • 3:00 – 6:00 PM</div>
+            <h3 class="text-xl font-bold mb-2">Technical Workshop: Intro to IoT</h3>
+            <p class="text-purple-200 text-sm mb-4">Build and deploy a simple sensor system; no prior embedded experience required.</p>
+            <div class="flex items-center justify-between">
+              <span class="text-sm text-purple-300"><i class="fas fa-map-marker-alt mr-2"></i>ECE Makerspace</span>
+              <a href="#" class="text-pink-300 hover:text-pink-200 text-sm">Save Seat <i class="fas fa-arrow-right ml-1"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 5 -->
+        <div class="glass-effect rounded-2xl overflow-hidden hover-lift">
+          <div class="p-6">
+            <div class="flex items-center text-sm text-pink-300 mb-2"><i class="fas fa-calendar-alt mr-2"></i>Oct 24, 2025 • 9:00 AM – 12:00 PM</div>
+            <h3 class="text-xl font-bold mb-2">STEM Outreach: Girls in Engineering</h3>
+            <p class="text-purple-200 text-sm mb-4">Volunteer with our K-12 partners to host hands-on STEM activities on campus.</p>
+            <div class="flex items-center justify-between">
+              <span class="text-sm text-purple-300"><i class="fas fa-map-marker-alt mr-2"></i>Main Quad</span>
+              <a href="#" class="text-pink-300 hover:text-pink-200 text-sm">Volunteer <i class="fas fa-arrow-right ml-1"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event 6 -->
+        <div class="glass-effect rounded-2xl overflow-hidden hover-lift">
+          <div class="p-6">
+            <div class="flex items-center text-sm text-pink-300 mb-2"><i class="fas fa-calendar-alt mr-2"></i>Oct 23–25, 2025</div>
+            <h3 class="text-xl font-bold mb-2">WE25 Conference Travel Group</h3>
+            <p class="text-purple-200 text-sm mb-4">Join our chapter delegation to New Orleans for SWE’s flagship annual conference.</p>
+            <div class="flex items-center justify-between">
+              <span class="text-sm text-purple-300"><i class="fas fa-map-marker-alt mr-2"></i>New Orleans, LA</span>
+              <a href="https://swe.org/" target="_blank" class="text-pink-300 hover:text-pink-200 text-sm">Learn More <i class="fas fa-arrow-right ml-1"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Events Footer Note -->
+      <div class="text-center mt-12 text-sm text-purple-200">
+        Looking for more? Follow our socials for live updates and announcements.
+      </div>
+    </div>
+  </section>
+
+  <!-- Research Section -->
+  <section id="research" class="py-20 bg-purple-900/50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-5xl font-bold mb-6">Research & Innovation</h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto"></div>
+      </div>
+      
+      <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+        <div class="space-y-6">
+          <h3 class="text-3xl font-bold text-gradient">Cutting-Edge Research</h3>
+          <p class="text-lg text-purple-100 leading-relaxed">
+            Our chapter members are actively involved in groundbreaking research projects 
+            across various engineering disciplines, contributing to technological advancement 
+            and innovation.
+          </p>
+          <div class="glass-effect p-6 rounded-2xl">
+            <h4 class="font-semibold mb-4 text-pink-300">Research Areas</h4>
+            <ul class="space-y-3 text-purple-200">
+              <li class="flex items-center"><i class="fas fa-microchip text-pink-300 mr-3"></i>Artificial Intelligence & Machine Learning</li>
+              <li class="flex items-center"><i class="fas fa-leaf text-pink-300 mr-3"></i>Sustainable Energy Solutions</li>
+              <li class="flex items-center"><i class="fas fa-heartbeat text-pink-300 mr-3"></i>Biomedical Engineering</li>
+              <li class="flex items-center"><i class="fas fa-network-wired text-pink-300 mr-3"></i>IoT & Smart Systems</li>
+            </ul>
+          </div>
+        </div>
+                 <div class="relative">
+           <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=600&h=400&fit=crop" 
+                alt="Indian Women in Research" 
+                class="w-full h-80 object-cover rounded-2xl image-hover">
+           <div class="absolute inset-0 bg-gradient-to-t from-purple-900/50 to-transparent rounded-2xl"></div>
+         </div>
+      </div>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="glass-effect p-6 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-3xl mb-4">
+            <i class="fas fa-flask"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Published Papers</h3>
+          <p class="text-purple-200 mb-4">
+            Members have published 25+ research papers in international journals and conferences.
+          </p>
+          <div class="text-2xl font-bold text-pink-300">25+</div>
+        </div>
+        
+        <div class="glass-effect p-6 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-3xl mb-4">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Research Awards</h3>
+          <p class="text-purple-200 mb-4">
+            Won 10+ research awards and recognitions at national and international levels.
+          </p>
+          <div class="text-2xl font-bold text-pink-300">10+</div>
+        </div>
+        
+        <div class="glass-effect p-6 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-3xl mb-4">
+            <i class="fas fa-handshake"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Industry Collaborations</h3>
+          <p class="text-purple-200 mb-4">
+            Collaborated with 15+ industry partners on research and development projects.
+          </p>
+          <div class="text-2xl font-bold text-pink-300">15+</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Contributions Section -->
+  <section id="contributions" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-5xl font-bold mb-6">Key Contributions</h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto"></div>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+        <div class="glass-effect p-8 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-4xl mb-4">
+            <i class="fas fa-chalkboard-teacher"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Educational Excellence</h3>
+          <p class="text-purple-200 mb-4">
+            Conducted 50+ technical workshops and training sessions, benefiting over 500 students across various engineering disciplines.
+          </p>
+          <ul class="text-sm text-purple-200 space-y-1">
+            <li>• Advanced Programming Workshops</li>
+            <li>• CAD & 3D Modeling Sessions</li>
+            <li>• IoT & Embedded Systems Training</li>
+            <li>• Machine Learning Bootcamps</li>
+          </ul>
+        </div>
+        
+        <div class="glass-effect p-8 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-4xl mb-4">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Competition Success</h3>
+          <p class="text-purple-200 mb-4">
+            Led teams to victory in 15+ national and international engineering competitions, showcasing innovation and technical prowess.
+          </p>
+          <ul class="text-sm text-purple-200 space-y-1">
+            <li>• SWE Design Competition Winners</li>
+            <li>• National Hackathon Champions</li>
+            <li>• Innovation Challenge Awards</li>
+            <li>• Technical Paper Presentations</li>
+          </ul>
+        </div>
+        
+        <div class="glass-effect p-8 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-4xl mb-4">
+            <i class="fas fa-network-wired"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Industry Partnerships</h3>
+          <p class="text-purple-200 mb-4">
+            Established partnerships with 25+ leading engineering companies, creating internship and career opportunities for members.
+          </p>
+          <ul class="text-sm text-purple-200 space-y-1">
+            <li>• Company Visits & Tours</li>
+            <li>• Guest Lecture Series</li>
+            <li>• Internship Programs</li>
+            <li>• Industry Mentorship</li>
+          </ul>
+        </div>
+        
+        <div class="glass-effect p-8 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-4xl mb-4">
+            <i class="fas fa-users"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Community Outreach</h3>
+          <p class="text-purple-200 mb-4">
+            Organized outreach programs reaching 1000+ students, promoting STEM education and women in engineering.
+          </p>
+          <ul class="text-sm text-purple-200 space-y-1">
+            <li>• School Outreach Programs</li>
+            <li>• STEM Awareness Campaigns</li>
+            <li>• Women's Day Celebrations</li>
+            <li>• Career Guidance Sessions</li>
+          </ul>
+        </div>
+        
+        <div class="glass-effect p-8 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-4xl mb-4">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Innovation Projects</h3>
+          <p class="text-purple-200 mb-4">
+            Developed 30+ innovative projects addressing real-world challenges in sustainability, healthcare, and technology.
+          </p>
+          <ul class="text-sm text-purple-200 space-y-1">
+            <li>• Sustainable Energy Solutions</li>
+            <li>• Healthcare Technology</li>
+            <li>• Smart City Initiatives</li>
+            <li>• Environmental Protection</li>
+          </ul>
+        </div>
+        
+        <div class="glass-effect p-8 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-4xl mb-4">
+            <i class="fas fa-award"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Leadership Development</h3>
+          <p class="text-purple-200 mb-4">
+            Trained 200+ student leaders through comprehensive leadership programs and mentorship initiatives.
+          </p>
+          <ul class="text-sm text-purple-200 space-y-1">
+            <li>• Leadership Workshops</li>
+            <li>• Public Speaking Training</li>
+            <li>• Project Management Skills</li>
+            <li>• Team Building Activities</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="text-center">
+        <div class="glass-effect p-8 rounded-2xl max-w-4xl mx-auto">
+          <h3 class="text-2xl font-bold mb-4 text-gradient">Impact Statistics</h3>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="text-center">
+              <div class="text-3xl font-bold text-pink-300">500+</div>
+              <div class="text-sm text-purple-200">Students Trained</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-pink-300">30+</div>
+              <div class="text-sm text-purple-200">Projects Completed</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-pink-300">15+</div>
+              <div class="text-sm text-purple-200">Awards Won</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-pink-300">1000+</div>
+              <div class="text-sm text-purple-200">Community Impact</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vision Section -->
+  <section id="vision" class="py-20 bg-purple-900/50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-5xl font-bold mb-6">Our Vision & Mission</h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto"></div>
+      </div>
+      
+      <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+        <div class="space-y-6">
+          <h3 class="text-3xl font-bold text-gradient">Vision Statement</h3>
+          <p class="text-lg text-purple-100 leading-relaxed">
+            To be the leading student chapter that empowers women engineers to achieve their full potential, 
+            fostering innovation, leadership, and technical excellence while creating a supportive community 
+            that drives positive change in the engineering landscape.
+          </p>
+          <div class="glass-effect p-6 rounded-2xl">
+            <h4 class="font-semibold mb-3 text-pink-300">Core Values</h4>
+            <ul class="space-y-2 text-purple-200">
+              <li class="flex items-center"><i class="fas fa-check-circle text-pink-300 mr-2"></i>Empowerment & Inclusion</li>
+              <li class="flex items-center"><i class="fas fa-check-circle text-pink-300 mr-2"></i>Innovation & Excellence</li>
+              <li class="flex items-center"><i class="fas fa-check-circle text-pink-300 mr-2"></i>Leadership & Mentorship</li>
+              <li class="flex items-center"><i class="fas fa-check-circle text-pink-300 mr-2"></i>Community & Collaboration</li>
+            </ul>
+          </div>
+        </div>
+        <div class="glass-effect p-8 rounded-2xl hover-lift">
+          <h3 class="text-2xl font-bold mb-6 text-gradient">Mission Statement</h3>
+          <p class="text-purple-100 leading-relaxed mb-6">
+            The SWE Sathyabama Student Chapter is more than a student organization—it is a movement committed 
+            to shaping a future where women engineers play a central role in innovation, leadership, and societal progress.
+          </p>
+          <div class="space-y-4">
+            <div class="flex items-start space-x-3">
+              <i class="fas fa-rocket text-pink-300 mt-1"></i>
+              <div>
+                <h4 class="font-semibold">Advancement</h4>
+                <p class="text-sm text-purple-200">Advancing women in engineering careers</p>
+              </div>
+            </div>
+            <div class="flex items-start space-x-3">
+              <i class="fas fa-users text-pink-300 mt-1"></i>
+              <div>
+                <h4 class="font-semibold">Community</h4>
+                <p class="text-sm text-purple-200">Building supportive networks and mentorship</p>
+              </div>
+            </div>
+            <div class="flex items-start space-x-3">
+              <i class="fas fa-lightbulb text-pink-300 mt-1"></i>
+              <div>
+                <h4 class="font-semibold">Innovation</h4>
+                <p class="text-sm text-purple-200">Fostering creativity and technical excellence</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center">
+        <h3 class="text-3xl font-bold mb-6">Design Philosophy</h3>
+        <p class="text-xl text-purple-100 max-w-4xl mx-auto leading-relaxed">
+          Our webpage reflects our vision through a modern and vibrant design, built on a purple color palette 
+          with subtle touches of pink, symbolizing strength, inclusivity, and inspiration. It highlights our 
+          programs, events, and success stories while connecting members to resources and opportunities that 
+          empower women to lead with confidence.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section id="programs" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-5xl font-bold mb-6">Our Programs</h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto"></div>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+        <div class="glass-effect p-8 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-4xl mb-4">
+            <i class="fas fa-chalkboard-teacher"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Technical Workshops</h3>
+          <p class="text-purple-200 mb-4">
+            Hands-on workshops covering cutting-edge technologies, programming languages, and engineering tools.
+          </p>
+          <ul class="text-sm text-purple-200 space-y-1">
+            <li>• Python & Machine Learning</li>
+            <li>• CAD & 3D Modeling</li>
+            <li>• IoT & Embedded Systems</li>
+          </ul>
+        </div>
+        
+        <div class="glass-effect p-8 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-4xl mb-4">
+            <i class="fas fa-user-tie"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Leadership Training</h3>
+          <p class="text-purple-200 mb-4">
+            Comprehensive leadership development programs to build confidence and management skills.
+          </p>
+          <ul class="text-sm text-purple-200 space-y-1">
+            <li>• Public Speaking</li>
+            <li>• Project Management</li>
+            <li>• Team Building</li>
+          </ul>
+        </div>
+        
+        <div class="glass-effect p-8 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-4xl mb-4">
+            <i class="fas fa-network-wired"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Industry Connect</h3>
+          <p class="text-purple-200 mb-4">
+            Networking events, industry visits, and mentorship programs with leading engineering companies.
+          </p>
+          <ul class="text-sm text-purple-200 space-y-1">
+            <li>• Company Visits</li>
+            <li>• Guest Lectures</li>
+            <li>• Internship Opportunities</li>
+          </ul>
+        </div>
+        
+        <div class="glass-effect p-8 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-4xl mb-4">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Competitions</h3>
+          <p class="text-purple-200 mb-4">
+            Participate in national and international engineering competitions and hackathons.
+          </p>
+          <ul class="text-sm text-purple-200 space-y-1">
+            <li>• SWE Design Competition</li>
+            <li>• Hackathons</li>
+            <li>• Innovation Challenges</li>
+          </ul>
+        </div>
+        
+        <div class="glass-effect p-8 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-4xl mb-4">
+            <i class="fas fa-hands-helping"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Mentorship</h3>
+          <p class="text-purple-200 mb-4">
+            One-on-one mentorship from experienced professionals and senior students.
+          </p>
+          <ul class="text-sm text-purple-200 space-y-1">
+            <li>• Career Guidance</li>
+            <li>• Academic Support</li>
+            <li>• Personal Development</li>
+          </ul>
+        </div>
+        
+        <div class="glass-effect p-8 rounded-2xl hover-lift">
+          <div class="text-pink-300 text-4xl mb-4">
+            <i class="fas fa-calendar-alt"></i>
+          </div>
+          <h3 class="text-xl font-bold mb-3">Events & Conferences</h3>
+          <p class="text-purple-200 mb-4">
+            Annual conferences, seminars, and special events celebrating women in engineering.
+          </p>
+          <ul class="text-sm text-purple-200 space-y-1">
+            <li>• Annual Conference</li>
+            <li>• Women's Day Celebrations</li>
+            <li>• Alumni Meet</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="text-center">
+        <div class="glass-effect p-8 rounded-2xl max-w-4xl mx-auto">
+          <h3 class="text-2xl font-bold mb-6 text-gradient">Program Highlights</h3>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="text-center">
+              <div class="text-3xl font-bold text-pink-300">50+</div>
+              <div class="text-sm text-purple-200">Workshops Conducted</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-pink-300">200+</div>
+              <div class="text-sm text-purple-200">Students Mentored</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-pink-300">25+</div>
+              <div class="text-sm text-purple-200">Industry Partners</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-pink-300">15+</div>
+              <div class="text-sm text-purple-200">Competitions Won</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-5xl font-bold mb-6">About Our Chapter</h2>
+        <div class="w-24 h-1 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto"></div>
+      </div>
+      
+      <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+        <div class="space-y-6">
+          <h3 class="text-3xl font-bold text-gradient">Our Foundation</h3>
+          <p class="text-lg text-purple-100 leading-relaxed">
+            With Sathyabama Institute of Science and Technology as our foundation, we proudly carry forward SWE's global mission of enabling women to achieve their full potential in careers as engineers and leaders.
+          </p>
+          <p class="text-lg text-purple-100 leading-relaxed">
+            Our initiatives are designed to foster personal growth, professional development, and impactful networking opportunities, equipping young women to thrive in diverse fields of engineering and beyond.
+          </p>
+          <div class="flex items-center space-x-4 pt-4">
+            <div class="text-center">
+              <div class="text-3xl font-bold text-pink-300">100+</div>
+              <div class="text-sm text-purple-200">Active Members</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-pink-300">50+</div>
+              <div class="text-sm text-purple-200">Events Hosted</div>
+            </div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-pink-300">25+</div>
+              <div class="text-sm text-purple-200">Industry Partners</div>
+            </div>
+          </div>
+        </div>
+                 <div class="relative">
+           <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop" 
+                alt="Indian Women Engineers Team" 
+                class="w-full h-80 object-cover rounded-2xl image-hover">
+           <div class="absolute inset-0 bg-gradient-to-t from-purple-900/50 to-transparent rounded-2xl"></div>
+         </div>
+      </div>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+                 <div class="glass-effect p-8 rounded-2xl hover-lift">
+           <div class="text-center mb-6">
+             <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&h=200&fit=crop&crop=face" 
+                  alt="Indian Women Academic Excellence" 
+                  class="w-full h-48 object-cover rounded-xl mb-4">
+             <i class="fas fa-graduation-cap text-4xl text-pink-300 mb-3"></i>
+             <h4 class="font-semibold mb-2">Academic Excellence</h4>
+             <p class="text-sm text-purple-200">Supporting academic achievement and research</p>
+           </div>
+         </div>
+         <div class="glass-effect p-8 rounded-2xl hover-lift">
+           <div class="text-center mb-6">
+             <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=300&h=200&fit=crop" 
+                  alt="Indian Women Leadership Development" 
+                  class="w-full h-48 object-cover rounded-xl mb-4">
+             <i class="fas fa-users text-4xl text-pink-300 mb-3"></i>
+             <h4 class="font-semibold mb-2">Leadership Development</h4>
+             <p class="text-sm text-purple-200">Building confident leaders for tomorrow</p>
+           </div>
+         </div>
+         <div class="glass-effect p-8 rounded-2xl hover-lift">
+           <div class="text-center mb-6">
+             <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=300&h=200&fit=crop" 
+                  alt="Indian Women Innovation Hub" 
+                  class="w-full h-48 object-cover rounded-xl mb-4">
+             <i class="fas fa-lightbulb text-4xl text-pink-300 mb-3"></i>
+             <h4 class="font-semibold mb-2">Innovation Hub</h4>
+             <p class="text-sm text-purple-200">Fostering creativity and problem-solving</p>
+           </div>
+         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join Section -->
+  <section id="join" class="py-20 bg-purple-900/50">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-5xl font-bold mb-6">Join Our Movement</h2>
+      <div class="w-24 h-1 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto mb-8"></div>
+      
+      <p class="text-xl text-purple-100 mb-8 leading-relaxed">
+        Be part of a community that's shaping the future of engineering. Connect with like-minded women, 
+        develop your skills, and build a network that will support your career growth.
+      </p>
+      
+      <div class="grid md:grid-cols-2 gap-8 mb-12">
+        <div class="glass-effect p-8 rounded-2xl text-left">
+          <h3 class="text-2xl font-bold mb-4 text-gradient">Why Join SWE?</h3>
+          <ul class="space-y-3 text-purple-200">
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-pink-300 mt-1 mr-3"></i>
+              Access to exclusive workshops and training programs
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-pink-300 mt-1 mr-3"></i>
+              Network with industry professionals and alumni
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-pink-300 mt-1 mr-3"></i>
+              Participate in national and international competitions
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-pink-300 mt-1 mr-3"></i>
+              Receive mentorship from experienced engineers
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-pink-300 mt-1 mr-3"></i>
+              Build leadership and communication skills
+            </li>
+          </ul>
+        </div>
+        
+        <div class="glass-effect p-8 rounded-2xl text-left">
+          <h3 class="text-2xl font-bold mb-4 text-gradient">Membership Benefits</h3>
+          <ul class="space-y-3 text-purple-200">
+            <li class="flex items-start">
+              <i class="fas fa-star text-pink-300 mt-1 mr-3"></i>
+              Free access to technical workshops and seminars
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-star text-pink-300 mt-1 mr-3"></i>
+              Priority registration for events and competitions
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-star text-pink-300 mt-1 mr-3"></i>
+              SWE membership certificate and recognition
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-star text-pink-300 mt-1 mr-3"></i>
+              Access to SWE's global network and resources
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-star text-pink-300 mt-1 mr-3"></i>
+              Career development and internship opportunities
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#" class="bg-gradient-to-r from-pink-400 to-purple-400 hover:from-pink-300 hover:to-purple-300 text-black font-semibold rounded-full px-8 py-4 text-lg shadow-lg transition-all hover-lift">
+          <i class="fas fa-user-plus mr-2"></i>Become a Member
+        </a>
+        <a href="https://swe.org/" target="_blank" class="glass-effect hover:bg-white/20 text-white font-semibold rounded-full px-8 py-4 text-lg transition-all hover-lift">
+          <i class="fas fa-external-link-alt mr-2"></i>Visit Official SWE
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 bg-purple-950/50">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-8 mb-8">
+        <div>
+          <div class="flex items-center space-x-3 mb-4">
+            <img src="logoo.jpg" alt="SWE Logo" class="h-10 w-10 rounded-full">
+            <div>
+              <h3 class="font-bold">SWE Sathyabama</h3>
+              <p class="text-xs text-purple-200">Student Chapter</p>
+            </div>
+          </div>
+          <p class="text-purple-200 text-sm">
+            Empowering women engineers to achieve their full potential and shape the future of technology.
+          </p>
+        </div>
+        
+        <div>
+          <h4 class="font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-purple-200">
+            <li><a href="#about" class="hover:text-pink-200 transition">About Us</a></li>
+            <li><a href="#vision" class="hover:text-pink-200 transition">Our Vision</a></li>
+            <li><a href="#contributions" class="hover:text-pink-200 transition">Contributions</a></li>
+            <li><a href="#research" class="hover:text-pink-200 transition">Research</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="font-semibold mb-4">Resources</h4>
+          <ul class="space-y-2 text-sm text-purple-200">
+            <li><a href="https://swe.org/" target="_blank" class="hover:text-pink-200 transition">Official SWE Website</a></li>
+            <li><a href="#" class="hover:text-pink-200 transition">Membership Benefits</a></li>
+            <li><a href="#" class="hover:text-pink-200 transition">Career Resources</a></li>
+            <li><a href="#" class="hover:text-pink-200 transition">Newsletter</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h4 class="font-semibold mb-4">Connect</h4>
+          <div class="flex space-x-4 mb-4">
+            <a href="#" class="text-pink-300 hover:text-pink-200 transition">
+              <i class="fab fa-instagram text-xl"></i>
+            </a>
+            <a href="#" class="text-pink-300 hover:text-pink-200 transition">
+              <i class="fab fa-linkedin text-xl"></i>
+            </a>
+            <a href="#" class="text-pink-300 hover:text-pink-200 transition">
+              <i class="fab fa-twitter text-xl"></i>
+            </a>
+            <a href="#" class="text-pink-300 hover:text-pink-200 transition">
+              <i class="fab fa-facebook text-xl"></i>
+            </a>
+          </div>
+          <p class="text-sm text-purple-200">
+            Subscribe to our newsletter for updates and opportunities.
+          </p>
+        </div>
+      </div>
+      
+      <div class="border-t border-purple-700 pt-8 text-center">
+        <p class="text-purple-200 text-sm">
+          © <span id="year"></span> SWE Sathyabama Student Chapter. All rights reserved. | 
+          <a href="https://swe.org/" target="_blank" class="underline hover:text-pink-200">Visit Official SWE Website</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    // Auto update year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Add scroll effect to header
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('header');
+      if (window.scrollY > 100) {
+        header.classList.add('bg-purple-900/90');
+      } else {
+        header.classList.remove('bg-purple-900/90');
+      }
+    });
+
+    // Create animated stars
+    function createStars() {
+      const starsContainer = document.getElementById('stars');
+      const numberOfStars = 100;
+      
+      for (let i = 0; i < numberOfStars; i++) {
+        const star = document.createElement('div');
+        star.className = 'star';
+        
+        // Random size between 1-3px
+        const size = Math.random() * 2 + 1;
+        star.style.width = size + 'px';
+        star.style.height = size + 'px';
+        
+        // Random position
+        star.style.left = Math.random() * 100 + '%';
+        star.style.top = Math.random() * 100 + '%';
+        
+        // Random animation delay
+        star.style.animationDelay = Math.random() * 3 + 's';
+        
+        starsContainer.appendChild(star);
+      }
+    }
+
+    // Initialize stars when page loads
+    window.addEventListener('load', createStars);
+
+    // Ensure external images load and add fallback
+    window.addEventListener('load', () => {
+      const allImages = document.querySelectorAll('img');
+      allImages.forEach((img) => {
+        try {
+          img.referrerPolicy = 'no-referrer';
+        } catch (e) {}
+        img.addEventListener('error', () => {
+          if (!img.dataset.fallbackApplied) {
+            img.dataset.fallbackApplied = 'true';
+            img.src = 'logoo.jpg';
+          }
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
